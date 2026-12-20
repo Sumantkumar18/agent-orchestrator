@@ -1,0 +1,9 @@
+langgraph>=0.2.60
+litellm>=1.50.0
+celery[redis]>=5.4.0
+redis>=5.0.0
+psycopg2-binary>=2.9.9
+chromadb==0.5.23
+numpy<2
+streamlit>=1.40.0
+requests>=2.32.0
