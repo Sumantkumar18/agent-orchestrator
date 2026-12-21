@@ -1,12 +1,6 @@
-import os
-from celery import Celery
 from app import db, memory
 from app.graph import graph
 
-db.init()
-celery = Celery("agent", broker=os.environ["REDIS_URL"], backend=os.environ["REDIS_URL"])
-
-@celery.task
 def run_task(task_id, guidance=""):
     row = db.q("SELECT prompt FROM tasks WHERE id=%s", (task_id,), True)[0]
     db.q("UPDATE tasks SET status='running', trace='' WHERE id=%s", (task_id,))
