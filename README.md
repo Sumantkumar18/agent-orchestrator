@@ -1,5 +1,11 @@
 # Multi-Agent Orchestrator
 
+## Live Demo
+
+Try the deployed application: **[Multi-Agent Orchestrator](https://agent-orchestrator-free.onrender.com/)**
+
+> The app is hosted on Render's free instance, which may spin down after inactivity. The free PostgreSQL database is temporary, so task data may not be available permanently.
+
 A task-oriented multi-agent application built with **Streamlit**, **LangGraph**, **LiteLLM**, and **Celery**. A supervisor agent routes each task to a researcher, analyst, writer, or human-approval step. Task status and execution traces are stored in PostgreSQL.
 
 ## Features
