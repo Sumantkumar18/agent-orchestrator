@@ -133,6 +133,4 @@ For a single-host deployment that supports all services, Docker Compose is the s
 - The UI password is an optional basic access gate, not a replacement for production-grade authentication.
 - Configure persistent volumes and backups before using the system for important workloads.
 
-## License
 
-No license has been specified yet. All rights remain with the repository owner unless a license is added.
