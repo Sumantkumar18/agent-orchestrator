@@ -1,7 +1,7 @@
 import os, re, json
 import litellm
 
-MODEL = os.getenv("LLM_MODEL", "gpt-4o-mini")
+MODEL = os.getenv("LLM_MODEL", "gemini/gemini-3.8-flash")
 
 def chat(system, user):
     r = litellm.completion(
