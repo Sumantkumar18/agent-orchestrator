@@ -1,7 +1,14 @@
-import os, uuid
-import chromadb
+import os
+import uuid
+
+try:
+    import chromadb
+except ImportError:
+    chromadb = None
 
 def _col():
+    if chromadb is None:
+        raise RuntimeError("ChromaDB is disabled in the free deployment.")
     c = chromadb.HttpClient(host=os.getenv("CHROMA_HOST", "chroma"), port=8000)
     return c.get_or_create_collection("agent_memory")
 
